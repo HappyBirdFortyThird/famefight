@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080b12" />
+    <meta name="description" content="Fame Fight — a responsive 3D boxing game prototype." />
+    <title>Fame Fight — Fight Night</title>
+  </head>
+  <body>
+    <div id="game-root">
+      <div id="topbar"><div class="brand">FAME <span>FIGHT</span><small>DEVELOPMENT BUILD 0.5</small></div><div id="round-label">EXHIBITION <i>•</i> 3:00</div><div class="top-actions"><button id="audio-button" aria-label="Toggle sound">SND ON</button><button id="style-button" aria-label="Change opponent style">STYLE: COUNTER</button><button id="pause-button" aria-label="Pause game">Ⅱ</button></div></div>
+      <div id="scoreboard">
+        <section class="fighter-card player-card"><div class="fighter-name">THE CONTENDER</div><div class="meter"><div id="player-health" class="meter-fill health"></div></div><div class="meter stamina"><div id="player-stamina" class="meter-fill"></div></div><div class="meter balance"><div id="player-balance" class="meter-fill"></div></div><div class="meter-caption"><span>HEALTH</span><span>STAMINA</span><span>BALANCE</span></div></section>
+        <div id="clock">3:00</div>
+        <section class="fighter-card rival-card"><div class="fighter-name">THE CHAMPION</div><div class="meter"><div id="enemy-health" class="meter-fill health"></div></div><div class="meter stamina"><div id="enemy-stamina" class="meter-fill"></div></div><div class="meter balance"><div id="enemy-balance" class="meter-fill"></div></div><div class="meter-caption"><span>HEALTH</span><span>STAMINA</span><span>BALANCE</span></div></section>
+      </div>
+      <div id="center-message" class="hidden"><strong id="message-title">FIGHT!</strong><span id="message-subtitle">Make it count.</span><button id="message-action">CONTINUE</button></div>
+      <div id="bottom-hud"><div class="controls"><b>MOVE</b> WASD <b>PUNCH</b> J / K / L / I <b>BODY</b> B <b>FEINT</b> F <b>GUARD</b> SHIFT <b>GUARD LEVEL</b> N <b>SLIP</b> SPACE <b>OPPONENT</b> T</div><div id="status">READY · FIND YOUR RANGE</div></div>
+      <div id="mobile-controls"><button data-action="jab">JAB</button><button data-action="cross">CROSS</button><button data-action="hook">HOOK</button><button data-action="uppercut">UPPER</button><button data-action="block">GUARD</button><button data-action="slip">SLIP</button><button data-action="body">BODY</button><button data-action="up">↑</button><button data-action="left">←</button><button data-action="down">↓</button><button data-action="right">→</button></div>
+      <canvas id="game-canvas"></canvas>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
